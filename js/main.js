@@ -3,6 +3,22 @@
 const taskList = document.querySelector('.menu');
 const content = document.querySelector('.content');
 
+(function firstRender() {
+    fetch('pages/task-1.html')
+        .then(response => {
+            if (!response.ok) {
+                throw new Error('Помилка завантаження сторінки');
+            }
+            return response.text();
+        })
+        .then(html => {
+            content.innerHTML = html;
+        })
+        .catch(error => {
+            content.innerHTML = `<p style="color:red;">${error.message}</p>`;
+        });
+})()
+
 taskList.addEventListener('click', function (event) {
     const link = event.target.closest('a');
     if (link) {
