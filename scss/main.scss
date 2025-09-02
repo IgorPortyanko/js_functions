@@ -7,9 +7,26 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    letter-spacing: 4px;
     position: fixed;
     width: 100%;
+
+    .homeworks{
+
+        &__title{
+            color: blue;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        &__link{
+            color: #eaf1ea;
+            background-color: rgb(38, 116, 119);
+            line-height: 1.5;
+            border-radius: 4px;
+            padding: 4px;
+        }
+    }
 }
 
 .header img {
@@ -22,6 +39,7 @@ h1 {
     font-weight: 900;
     flex: 1 1 auto;
     text-align: center;
+    letter-spacing: 4px;
 }
 
 .main {
