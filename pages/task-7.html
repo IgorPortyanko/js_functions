@@ -1,0 +1,42 @@
+<div class="wrapper">
+    <h2 class="content__title">Завдання 7</h2>
+
+    <p class="content__task">Напиши функцію, яка перевіряє, чи є передане їй число “досконалим числом”. Досконале число - це число, яке дорівнює сумі всіх своїх дільників.</p>
+
+    <div class="wrap">
+        <div class="panel">
+            <div class="panel-header">
+                <span>📝 JavaScript Код</span>
+                <button class="run-btn" id="runButton">▶️ Запустити</button>
+            </div>
+            <textarea id="codeEditor" placeholder="// Введіть ваш JavaScript код тут...">
+function isPerfectNumber(num) {
+    if (num <= 1) return false;
+    let sum = 0;
+
+    for (let i = 1; i <= num / 2; i++) {
+        if (num % i === 0) {
+            sum += i;
+        }
+    }
+    return sum === num;
+}
+
+console.log(isPerfectNumber(6));
+console.log(isPerfectNumber(28));
+console.log(isPerfectNumber(12));
+console.log(isPerfectNumber(1));
+            </textarea>
+        </div>
+
+        <div class="panel">
+            <div class="panel-header output-header">
+                <span>📺 Результат</span>
+                <button class="clear-btn" id="clearButton">🗑️ Очистити</button>
+            </div>
+            <div id="output"></div>
+        </div>
+    </div>
+
+    <script src="js/editor.js"></script>
+</div>

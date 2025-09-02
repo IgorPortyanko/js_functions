@@ -1,0 +1,156 @@
+<div class="wrapper">
+    <h2 class="content__title">Завдання 1</h2>
+
+    <p class="content__task">Напиши всі можливі варіанти створення функцій.</p>
+
+    <ul class="functions">
+        <li class="functions__item">
+            <h4 class="functions__title">Function Declaration</h4>
+            <p class="functions__desk">Оголошується ключовим словом function на верхньому рівні.</p>
+            <p class="function__desk">Піднімається (hoisting), тому можна викликати до оголошення.</p>
+            <textarea class="functions__area" name="func1" >
+function sayHello() {
+    console.log('Hello!');
+}
+sayHello();
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">Function Expression (Функціональний вираз)</h4>
+            <p class="function__desk">Функція присвоюється змінній.</p>
+            <textarea class="functions__area" name="func2" >
+const sayHello = function() {
+    console.log('Hello!');
+};
+sayHello();
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">Named Function Expression</h4>
+            <p class="function__desk">Функція з іменем у виразі.</p>
+            <textarea class="functions__area" name="func3" >
+const sayHello = function greet() {
+    console.log('Hello!');
+};
+sayHello();
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">Arrow Function (Стрілкова функція)</h4>
+            <p class="function__desk">Скорочений синтаксис.</p>
+            <p class="function__desk">Не має this, arguments, super.</p>
+            <p class="function__desk">Не можна використовувати як конструктор.</p>
+            <textarea class="functions__area" name="func4" >
+const sum = (a, b) => a + b;
+
+console.log(sum(2, 3)); // 5
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">Function Constructor</h4>
+            <p class="function__desk">Створює функцію динамічно (як eval).</p>
+            <p class="function__desk">Використовувати рідко (ризик безпеки, низька продуктивність).</p>
+            <textarea class="functions__area" name="func5" >
+const add = new Function('a', 'b', 'return a + b');
+console.log(add(2, 3)); // 5
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">Метод в об'єкті (Object Method)</h4>
+            <textarea class="functions__area" name="func6" >
+const obj = {
+    greet() {
+        console.log('Hello!');
+    }
+};
+obj.greet();
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">Функція в об'єкті як вираз</h4>
+            <textarea class="functions__area" name="func7" >
+const obj = {
+    greet: function() {
+        console.log('Hello!');
+    }
+};
+obj.greet();
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">Класовий метод (Class Method)</h4>
+            <textarea class="functions__area" name="func8" >
+class User {
+    sayHello() {
+        console.log('Hello!');
+    }
+}
+const user = new User();
+user.sayHello();
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">Generator Function</h4>
+            <p class="function__desk">Функція з function*, повертає ітератор.</p>
+            <textarea class="functions__area" name="func9" >
+function* generator() {
+    yield 1;
+    yield 2;
+    yield 3;
+}
+const gen = generator();
+console.log(gen.next()); // {value:1, done:false}
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">Async Function</h4>
+            <p class="function__desk">Функція, яка завжди повертає Promise.</p>
+            <textarea class="functions__area" name="func10" >
+async function fetchData() {
+    return 'Data loaded';
+}
+fetchData().then(console.log);
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">Async Arrow Function</h4>
+            <textarea class="functions__area" name="func11" >
+const fetchData = async () => {
+    return 'Data loaded';
+};
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">IIFE (Immediately Invoked Function Expression)</h4>
+            <p class="function__desk">Самовиконувана функція.</p>
+            <textarea class="functions__area" name="func12" >
+(function() {
+    console.log('IIFE!');
+})();
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">Callback Function</h4>
+            <p class="function__desk">Функція, передана як аргумент іншій функції.</p>
+            <textarea class="functions__area" name="func13" >
+setTimeout(function() {
+    console.log('Done!');
+}, 1000);
+            </textarea>
+        </li>
+        <li class="functions__item">
+            <h4 class="functions__title">Higher-Order Function</h4>
+            <p class="function__desk">Функція, яка повертає іншу функцію.</p>
+            <textarea class="functions__area" name="func13" >
+function createMultiplier(factor) {
+    return function(num) {
+        return num * factor;
+    };
+}
+const double = createMultiplier(2);
+console.log(double(5)); // 10
+            </textarea>
+        </li>
+    </ul>
+
+</div>

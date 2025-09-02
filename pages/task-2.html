@@ -1,0 +1,29 @@
+<div class="wrapper">
+    <h2 class="content__title">Завдання 2</h2>
+    <p class="content__task">Створи функцію, яка буде виводити кількість переданих їй аргументів.</p>
+    <div class="wrap">
+        <div class="panel">
+            <div class="panel-header">
+                <span>📝 JavaScript Код</span>
+                <button class="run-btn" id="runButton">▶️ Запустити</button>
+            </div>
+            <textarea id="codeEditor" placeholder="// Введіть ваш JavaScript код тут...">
+function argumentsNum (...args) {
+    return args.length
+}
+
+console.log(argumentsNum(3, 5, 4, 90, 'hello'));
+            </textarea>
+        </div>
+
+        <div class="panel">
+            <div class="panel-header output-header">
+                <span>📺 Результат</span>
+                <button class="clear-btn" id="clearButton">🗑️ Очистити</button>
+            </div>
+            <div id="output"></div>
+        </div>
+    </div>
+
+    <script src="js/editor.js"></script>
+</div>

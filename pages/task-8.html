@@ -1,0 +1,49 @@
+<div class="wrapper">
+    <h2 class="content__title">Завдання 8</h2>
+
+    <p class="content__task">Напиши функцію, яка приймає мінімальне і максимальне значення для діапазону, і виводить тільки ті числа з діапазону, які є досконалими. Використовуй написану раніше функцію, щоб дізнатися, чи є це число досконалим.</p>
+
+    <div class="wrap">
+        <div class="panel">
+            <div class="panel-header">
+                <span>📝 JavaScript Код</span>
+                <button class="run-btn" id="runButton">▶️ Запустити</button>
+            </div>
+            <textarea id="codeEditor" placeholder="// Введіть ваш JavaScript код тут...">
+function isPerfectNumber(num) {
+    if (num <= 1) return false;
+    let sum = 0;
+
+    for (let i = 1; i <= num / 2; i++) {
+        if (num % i === 0) {
+            sum += i;
+        }
+    }
+    return sum === num;
+}
+
+function findPerfectNumbers(min, max) {
+    let result = [];
+
+    for (let i = min; i <= max; i++) {
+        if (isPerfectNumber(i)) {
+            result.push(i);
+        }
+    }
+    return result;
+}
+
+console.log(findPerfectNumbers(1, 10000));
+            </textarea>
+        </div>
+
+        <div class="panel">
+            <div class="panel-header output-header">
+                <span>📺 Результат</span>
+                <button class="clear-btn" id="clearButton">🗑️ Очистити</button>
+            </div>
+            <div id="output"></div>
+        </div>
+    </div>
+    <script src="js/editor.js"></script>
+</div>

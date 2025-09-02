@@ -1,0 +1,38 @@
+
+<div class="wrapper">
+    <h2 class="content__title">Завдання 4</h2>
+
+    <p class="content__task">Напиши функцію, яка обчислює факторіал переданого їй числа.</p>
+
+    <div class="wrap">
+        <div class="panel">
+            <div class="panel-header">
+                <span>📝 JavaScript Код</span>
+                <button class="run-btn" id="runButton">▶️ Запустити</button>
+            </div>
+            <textarea id="codeEditor" placeholder="// Введіть ваш JavaScript код тут...">
+function factorial( num ) {
+    let result = 1
+    for (let i = 1; i <= num; i++){
+        result *= i
+    }
+
+    return result
+}
+
+console.log(factorial(4));
+console.log(factorial(5));
+            </textarea>
+        </div>
+
+        <div class="panel">
+            <div class="panel-header output-header">
+                <span>📺 Результат</span>
+                <button class="clear-btn" id="clearButton">🗑️ Очистити</button>
+            </div>
+            <div id="output"></div>
+        </div>
+    </div>
+
+    <script src="js/editor.js"></script>
+</div>

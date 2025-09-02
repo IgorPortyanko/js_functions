@@ -1,0 +1,32 @@
+<div class="wrapper">
+    <h2 class="content__title">Завдання 5</h2>
+
+    <p class="content__task">Напиши функцію, яка приймає три окремі цифри і перетворює їх в одне число. Наприклад: цифри 1, 4, 9 перетворяться в число 149.</p>
+
+    <div class="wrap">
+        <div class="panel">
+            <div class="panel-header">
+                <span>📝 JavaScript Код</span>
+                <button class="run-btn" id="runButton">▶️ Запустити</button>
+            </div>
+            <textarea id="codeEditor" placeholder="// Введіть ваш JavaScript код тут...">
+function argsToOneNumber (...args) {
+    return +args.join('')
+}
+
+console.log(argsToOneNumber(3, 4, 7))
+console.log(typeof argsToOneNumber(3, 4, 7, 2))
+            </textarea>
+        </div>
+
+        <div class="panel">
+            <div class="panel-header output-header">
+                <span>📺 Результат</span>
+                <button class="clear-btn" id="clearButton">🗑️ Очистити</button>
+            </div>
+            <div id="output"></div>
+        </div>
+    </div>
+
+    <script src="js/editor.js"></script>
+</div>

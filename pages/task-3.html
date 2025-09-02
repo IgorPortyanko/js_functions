@@ -1,0 +1,39 @@
+
+<div class="wrapper">
+    <h2 class="content__title">Завдання 3</h2>
+
+    <p class="content__task">Напиши функцію, яка приймає 2 числа і повертає :
+        -1, якщо перше число менше, ніж друге; 
+        1 - якщо перше число більше, ніж друге; 
+        0 - якщо числа рівні.</p>
+
+        <div class="wrap">
+        <div class="panel">
+            <div class="panel-header">
+                <span>📝 JavaScript Код</span>
+                <button class="run-btn" id="runButton">▶️ Запустити</button>
+            </div>
+            <textarea id="codeEditor" placeholder="// Введіть ваш JavaScript код тут...">
+function compareNum(a, b) {
+    if(a === b ) return 0
+    else if(a > b) return 1
+    else return -1
+}
+
+console.log(compareNum(3, 5));
+console.log(compareNum(8, 5));
+console.log(compareNum(5, 5));
+            </textarea>
+        </div>
+
+        <div class="panel">
+            <div class="panel-header output-header">
+                <span>📺 Результат</span>
+                <button class="clear-btn" id="clearButton">🗑️ Очистити</button>
+            </div>
+            <div id="output"></div>
+        </div>
+    </div>
+
+    <script src="js/editor.js"></script>
+</div>
